@@ -1,0 +1,11 @@
+# Build output
+*.exe
+*.apk
+android/build/
+__pycache__/
+
+# Android signing key: never commit
+*.keystore
+*.jks
+signing/
+password.txt
