@@ -4,7 +4,7 @@ Scans the image codes that QrLink shows on a Windows PC, restores the image and 
 
 ## Install
 
-1. Build `QrLinkReader.apk` with `build.sh` (see **Source**), copy it to the phone and open it there.
+1. On the phone, download `QrLinkReader.apk` from the [latest release](https://github.com/yamikiri/qrlink/releases/latest) and open it. You can also build it yourself with `build.sh` (see **Source**), but an app signed with another key does not install over this one.
 2. Allow your browser or file app to install apps when Android asks. The app is not from Google Play, so Android may show a warning.
 3. Open **QrLink Reader** and allow the camera.
 

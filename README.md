@@ -10,14 +10,14 @@ It makes the QR codes on your computer. It sends links nowhere except to your br
 
 You need Windows 10 or 11. Administrator rights are not needed.
 
-1. Download this repository (**Code**, then **Download ZIP**), extract it and run `build.cmd`. It builds `QrLink.exe` from the source with the compiler that is part of Windows, so there is nothing else to install. Then run `QrLink.exe`. It is not signed, so Windows may show a warning.
+1. Download `QrLink.exe` from the [latest release](https://github.com/yamikiri/qrlink/releases/latest) and run it. It is not signed, so Windows may show a warning. To avoid running a downloaded program, build it yourself: download this repository (**Code**, then **Download ZIP**), extract it and run `build.cmd`, which uses the compiler that is part of Windows.
 2. Check that your real browser is selected, then select **Install**. This copies QrLink to `%LOCALAPPDATA%\Programs\QrLink` and registers it for your user account.
 3. Select **Open Windows default apps**. In Windows Settings, find QrLink and set it for both **HTTP** and **HTTPS**. Windows does not let a program do this step for you.
 4. Click a link in an email or chat program to try it.
 
 If your browser later asks to become the default again, decline.
 
-To update from an earlier version, build and run the new `QrLink.exe` and select **Reinstall**.
+To update from an earlier version, run the new `QrLink.exe` and select **Reinstall**.
 
 ## Use
 
@@ -47,7 +47,7 @@ The small picture in QrLink is exactly what the phone will get. Click it to chec
 
 A 1000 × 640 screenshot takes about 10 codes and a 1920 × 1080 one about 15 to 25, depending on how much is on it. A 512 × 512 photo takes about 15.
 
-The reader page is https://yamikiri.github.io/qrlink-reader/. On an iPhone, open it in Safari, tap Share, then **Add to Home Screen** to use it as an app without a network. For Android there is a separate app, QrLink Reader, in the [`android`](android) folder; with it, skip the first code. `qr-image-reader.html` in this folder also works without a network, but a page opened from a phone's storage usually cannot use the camera live, so there you take photos of the codes and choose them all.
+The reader page is https://yamikiri.github.io/qrlink-reader/. On an iPhone, open it in Safari, tap Share, then **Add to Home Screen** to use it as an app without a network. For Android there is a separate app, QrLink Reader (`QrLinkReader.apk` in the [latest release](https://github.com/yamikiri/qrlink/releases/latest)); with it, skip the first code. `qr-image-reader.html` in this folder also works without a network, but a page opened from a phone's storage usually cannot use the camera live, so there you take photos of the codes and choose them all.
 
 ## Uninstall
 
